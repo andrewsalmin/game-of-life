@@ -14,7 +14,7 @@ let field;
 let newField;
 let age;
 
-let initialFill = 0.5;
+let initialFill = 0.4;
 
 let relatedBoundaries = true;
 
@@ -92,8 +92,6 @@ function initialization() {
 }
 
 function go() {
-  newField = field.map((row) => row.slice());
-
   for (let i = 0; i < fieldHeight; i++) {
     for (let j = 0; j < fieldWidth; j++) {
       let neighbors = 0;
@@ -238,13 +236,9 @@ function go() {
 
       // day&night B3678/S34678
       if (field[i][j] == 0) {
-        if (neighbors == 3 || neighbors >= 6) {
-          newField[i][j] = 1;
-        }
+        newField[i][j] = [3, 6, 7, 8].includes(neighbors) ? 1 : 0;
       } else {
-        if (neighbors <= 2 || neighbors == 5) {
-          newField[i][j] = 0;
-        }
+        newField[i][j] = [3, 4, 6, 7, 8].includes(neighbors) ? 1 : 0;
       }
     }
   }
@@ -268,11 +262,7 @@ function go() {
     }
   }
 
-  for (let i = 0; i < fieldHeight; i++) {
-    for (let j = 0; j < fieldWidth; j++) {
-      field[i][j] = newField[i][j];
-    }
-  }
+  field = newField.map((row) => row.slice());
 
   // field removing
   ctx.fillStyle = "#000000";
@@ -315,6 +305,4 @@ function go() {
       }
     }
   }
-
-  currentFillCalculation();
 }

@@ -14,7 +14,7 @@ let field;
 let newField;
 let age;
 
-let initialFill = 0.5;
+let initialFill = 0.4;
 
 let relatedBoundaries = true;
 
@@ -92,8 +92,6 @@ function initialization() {
 }
 
 function go() {
-  newField = field.map((row) => row.slice());
-
   for (let i = 0; i < fieldHeight; i++) {
     for (let j = 0; j < fieldWidth; j++) {
       let neighbors = 0;
@@ -238,13 +236,9 @@ function go() {
 
       // original B3/S23
       if (field[i][j] == 0) {
-        if (neighbors == 3) {
-          newField[i][j] = 1;
-        }
+        newField[i][j] = [3].includes(neighbors) ? 1 : 0;
       } else {
-        if (neighbors <= 1 || neighbors >= 4) {
-          newField[i][j] = 0;
-        }
+        newField[i][j] = [2, 3].includes(neighbors) ? 1 : 0;
       }
     }
   }
@@ -268,11 +262,7 @@ function go() {
     }
   }
 
-  for (let i = 0; i < fieldHeight; i++) {
-    for (let j = 0; j < fieldWidth; j++) {
-      field[i][j] = newField[i][j];
-    }
-  }
+  field = newField.map((row) => row.slice());
 
   // field removing
   ctx.fillStyle = "#000000";
@@ -315,6 +305,4 @@ function go() {
       }
     }
   }
-
-  currentFillCalculation();
 }
