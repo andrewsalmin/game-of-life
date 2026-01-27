@@ -6,8 +6,8 @@
 
 | Версия | Описание | Скриншот |
 |:------:|:---------|:---------|
-| **[Conway](./conway)** | Классическая "Жизнь" — исходные правила Конвея | <a href="./conway/screenshot.png" target="_blank"><img src="./conway/screenshot.png" alt="conway preview" width="400"></a> |
-| **[Day & Night](./day&night)** | День и ночь — вариация с иными правилами выживания и рождения клеток | <a href="./day&night/screenshot.png" target="_blank"><img src="./day&night/screenshot.png" alt="day&night preview" width="400"></a> |
+| **[Conway](visualization/conway)** | Классическая "Жизнь" — исходные правила Конвея | <a href="visualization/conway/screenshot.png" target="_blank"><img src="visualization/conway/screenshot.png" alt="conway preview" width="400"></a> |
+| **[Day & Night](visualization/day&night)** | День и ночь — вариация с иными правилами выживания и рождения клеток | <a href="visualization/day&night/screenshot.png" target="_blank"><img src="visualization/day&night/screenshot.png" alt="day&night preview" width="400"></a> |
 
 Кроме этого, в обеих реализациях каждая клетка имеет возраст:
 - Более молодые клетки отображаются зелёным цветом 🟩.
@@ -15,8 +15,8 @@
 
 ## ▶️ Демонстрация
 
-- 🧩 [Conway](https://andrewsalmin.github.io/game-of-life/conway)<br>
-- 🌗 [Day & Night](https://andrewsalmin.github.io/game-of-life/day&night)
+- 🧩 [Conway](https://andrewsalmin.github.io/game-of-life/visualization/conway)<br>
+- 🌗 [Day & Night](https://andrewsalmin.github.io/game-of-life/visualization/day&night)
 
 ## ⚙️ Правила игры
 ### 🧩 Классическая версия (Conway’s Game of Life)
@@ -45,17 +45,19 @@
 ```bash
     .
     │
-    ├── conway/             # Классическая версия
-    │   ├── index.html
-    │   ├── style.css
-    │   ├── main.js
-    │   └── screenshot.png
-    │
-    ├── day&night/          # Версия Day & Night
-    │   ├── index.html
-    │   ├── style.css
-    │   ├── main.js
-    │   └── screenshot.png
+    ├── visualization/
+    │   │
+    │   ├── conway/             # Классическая версия
+    │   │   ├── index.html
+    │   │   ├── style.css
+    │   │   ├── main.js
+    │   │   └── screenshot.png
+    │   │
+    │   └── day&night/          # Версия Day & Night
+    │       ├── index.html
+    │       ├── style.css
+    │       ├── main.js
+    │       └── screenshot.png
     │
     └── README.md
 ```
@@ -75,6 +77,7 @@
     cd game-of-life
     
     # Перейти в нужную версию:
+    cd visualization
     cd conway  # или cd day&night
     
     # Открыть файл index.html в браузере
