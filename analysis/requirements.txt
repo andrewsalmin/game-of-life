@@ -1,0 +1,11 @@
+# Основные зависимости
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.12
+tqdm>=4.65
+notebook>=6.4,<7
+
+# Для совместимости и сборки пакетов
+setuptools>=68
+wheel>=0.41
