@@ -18,6 +18,8 @@ let initialFill = 0.4;
 
 let relatedBoundaries = true;
 
+let step = 0;
+
 initialization();
 
 setInterval(go, 50);
@@ -305,4 +307,7 @@ function go() {
       }
     }
   }
+  step++;
+
+  document.title = "Conway: step " + step;
 }
