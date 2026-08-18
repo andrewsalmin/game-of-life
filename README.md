@@ -64,7 +64,7 @@
 ```bash
     .
     |
-    ├── visualisation/
+    ├── visualization/
     |   │
     |   ├── conway/                        # Визуализация классической версии
     |   │   ├── index.html
@@ -108,7 +108,8 @@
     # Запустить визуализацию
     cd visualization
     cd conway  # или cd day&night
-    index.html
+    start index.html                               # Windows
+    open index.html                                # macOS
     
     # ИЛИ
     
