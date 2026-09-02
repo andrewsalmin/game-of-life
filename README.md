@@ -7,7 +7,7 @@
 | Версия | Описание | Скриншот |
 |:------:|:---------|:---------|
 | **[Conway](visualization/conway)** | Классическая "Жизнь" — исходные правила Конвея | <a href="visualization/conway/screenshot.png" target="_blank"><img src="visualization/conway/screenshot.png" alt="conway preview" width="400"></a> |
-| **[Day & Night](visualization/day&night)** | День и ночь — вариация с иными правилами выживания и рождения клеток | <a href="visualization/day&night/screenshot.png" target="_blank"><img src="visualization/day&night/screenshot.png" alt="day&night preview" width="400"></a> |
+| **[Day & Night](visualization/day-night)** | День и ночь — вариация с иными правилами выживания и рождения клеток | <a href="visualization/day-night/screenshot.png" target="_blank"><img src="visualization/day-night/screenshot.png" alt="day&night preview" width="400"></a> |
 
 Кроме этого, в обеих реализациях каждая клетка имеет возраст:
 - Более молодые клетки отображаются зелёным цветом 🟩.
@@ -16,7 +16,7 @@
 ## ▶️ Демонстрация
 
 - 🧩 [Conway](https://andrewsalmin.github.io/game-of-life/visualization/conway)<br>
-- 🌗 [Day & Night](https://andrewsalmin.github.io/game-of-life/visualization/day&night)
+- 🌗 [Day & Night](https://andrewsalmin.github.io/game-of-life/visualization/day-night)
 
 ## ⚙️ Правила игры
 ### 🧩 Классическая версия (Conway’s Game of Life)
@@ -72,7 +72,7 @@
     |   │   ├── main.js
     |   │   └── screenshot.png
     |   │
-    |   └── day&night/                     # Визуализация версии Day & Night
+    |   └── day-night/                     # Визуализация версии Day & Night
     |       ├── index.html
     |       ├── style.css
     |       ├── main.js
@@ -107,7 +107,7 @@
 
     # Запустить визуализацию
     cd visualization
-    cd conway  # или cd day&night
+    cd conway  # или cd day-night
     start index.html                               # Windows
     open index.html                                # macOS
     
