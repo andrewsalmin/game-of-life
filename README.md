@@ -69,14 +69,17 @@
     |   ├── conway/                        # Визуализация классической версии
     |   │   ├── index.html
     |   │   ├── style.css
-    |   │   ├── main.js
+    |   │   ├── main.js                    # только правила рождения/выживания
     |   │   └── screenshot.png
     |   │
-    |   └── day-night/                     # Визуализация версии Day & Night
-    |       ├── index.html
-    |       ├── style.css
-    |       ├── main.js
-    |       └── screenshot.png
+    |   ├── day-night/                     # Визуализация версии Day & Night
+    |   |   ├── index.html
+    |   |   ├── style.css
+    |   |   ├── main.js                    # только правила рождения/выживания
+    |   |   └── screenshot.png
+    |   │
+    |   └── shared/
+    |       └── game-of-life.js            # общий движок симуляции и отрисовки
     |
     ├── analysis/
     |   │
