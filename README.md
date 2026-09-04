@@ -1,6 +1,11 @@
 # 🌱 Game of Life
 Данный репозиторий содержит реализацию клеточного автомата **"Игра Жизнь" (Conway's Game of Life)** на чистом JavaScript, а также результаты и анализ симуляций автомата.
 
+## ▶️ Демонстрация
+
+- 🧩 [Conway](https://andrewsalmin.github.io/game-of-life/visualization/conway)<br>
+- 🌗 [Day & Night](https://andrewsalmin.github.io/game-of-life/visualization/day-night)
+
 ## 🕹️ Версии проекта
 В проекте представлены две версии игры:
 
@@ -12,11 +17,6 @@
 Кроме этого, в обеих реализациях каждая клетка имеет возраст:
 - Более молодые клетки отображаются зелёным цветом 🟩.
 - По мере старения их цвет постепенно переходит в оранжевый 🟧.
-
-## ▶️ Демонстрация
-
-- 🧩 [Conway](https://andrewsalmin.github.io/game-of-life/visualization/conway)<br>
-- 🌗 [Day & Night](https://andrewsalmin.github.io/game-of-life/visualization/day-night)
 
 ## ⚙️ Правила игры
 ### 🧩 Классическая версия (Conway’s Game of Life)
