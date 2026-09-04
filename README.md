@@ -56,6 +56,8 @@
 - period — период для исхода *cycle*.
 
 ### 🌐 Онлайн‑просмотр
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/andrewsalmin/game-of-life/blob/main/analysis/game-of-life-analysis.ipynb)
+
 [![View in nbviewer](https://img.shields.io/badge/Open%20in-nbviewer-blue?logo=jupyter)](https://nbviewer.org/github/andrewsalmin/game-of-life/blob/main/analysis/game-of-life-analysis.ipynb)
 
 [![Launch Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/andrewsalmin/game-of-life/HEAD?labpath=analysis%2Fgame-of-life-analysis.ipynb)
